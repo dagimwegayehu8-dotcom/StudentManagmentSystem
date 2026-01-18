@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="studentmanagementsystem.LoginController"
+            prefWidth="400" prefHeight="300">
+
+    <VBox spacing="15" alignment="CENTER"
+          layoutX="50" layoutY="20" prefWidth="300">
+
+        <ImageView fitHeight="80" fitWidth="80">
+            <image>
+                <Image url="@images/student.jpg"/>
+            </image>
+        </ImageView>
+
+        <Label text="Login"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <TextField fx:id="txtUsername" promptText="Username"/>
+        <PasswordField fx:id="txtPassword" promptText="Password"/>
+
+        <Button text="Login" onAction="#loginUser"
+                style="-fx-background-color:#4CAF50; -fx-text-fill:white;"/>
+
+        <Label fx:id="lblMessage"
+               style="-fx-text-fill:red; -fx-font-weight:bold;"/>
+    </VBox>
+</AnchorPane>
